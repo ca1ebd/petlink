@@ -1,0 +1,68 @@
+[
+  {
+    "what": "beacon, room for a pet",
+    "fields": {
+      "dev": 4660,
+      "open": true,
+      "to": 0,
+      "xfer": 0,
+      "ack_to": 0,
+      "ack_xfer": 0,
+      "pet": null
+    },
+    "hex": "1effffff504811341200000000000000000000000000000000000000000000"
+  },
+  {
+    "what": "giving Mochi to 0x5678",
+    "fields": {
+      "dev": 4660,
+      "open": false,
+      "to": 22136,
+      "xfer": 9,
+      "ack_to": 0,
+      "ack_xfer": 0,
+      "pet": {
+        "name": "Mochi",
+        "species": 1,
+        "color": 227,
+        "health": 87,
+        "hops": 3,
+        "id": 48879
+      }
+    },
+    "hex": "1effffff5048103412785609000000efbe01e357034d6f6368690000000000"
+  },
+  {
+    "what": "0x5678 confirming it",
+    "fields": {
+      "dev": 22136,
+      "open": false,
+      "to": 0,
+      "xfer": 0,
+      "ack_to": 4660,
+      "ack_xfer": 9,
+      "pet": null
+    },
+    "hex": "1effffff504810785600000034120900000000000000000000000000000000"
+  },
+  {
+    "what": "swap: giving and confirming at once, 10-letter name",
+    "fields": {
+      "dev": 4660,
+      "open": true,
+      "to": 22136,
+      "xfer": 255,
+      "ack_to": 22136,
+      "ack_xfer": 1,
+      "pet": {
+        "name": "Bartholome",
+        "species": 1,
+        "color": 227,
+        "health": 0,
+        "hops": 3,
+        "id": 48879
+      }
+    },
+    "hex": "1effffff50481134127856ff785601efbe01e3000342617274686f6c6f6d65"
+  }
+]
